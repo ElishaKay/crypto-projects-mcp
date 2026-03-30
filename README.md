@@ -17,6 +17,10 @@ An MCP server that provides cryptocurrency project data from [Mobula.io](https:/
 - **Structured Output**: Format project data into a well-organized Markdown document with sections for overview, market data, investors, exchanges, token distribution, and release schedules.
 - **Language Support**: Customize output language based on system locale or user-specified settings.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-crypto-projects-mcp).
+
 ## Installation
 
 ### Prerequisites
